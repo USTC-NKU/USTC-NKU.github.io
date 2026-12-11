@@ -411,6 +411,7 @@ var BJData = [
     [{name:'北京市'}, {name:'桂林市'}],
     [{name:'北京市'}, {name:'惠州市'}],
     [{name:'北京市'}, {name:'武汉市'}],
+    [{name:'北京市'}, {name:'大同市'}],
 ];
 
 var convertData = function (data) {
